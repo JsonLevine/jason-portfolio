@@ -16,6 +16,7 @@ import Jlingo from "./components/Jlingo"
 import ScrollToTop from "./components/ScrollToTop";
 import Scattergories from "./components/Scattergories";
 import Eats from "./components/Eats";
+import Cerberus from "./components/Cerberus";
 
 export default function App() {
   const [init, setInit] = useState(false);
@@ -47,6 +48,7 @@ export default function App() {
           <Route path="/" element={<Homepage useReducedMotion={reducedMotion}/>} />
           <Route path="/jlingo" element={<Jlingo useReducedMotion={reducedMotion}/>} />
           <Route path="/scattergories" element={<Scattergories/>} />
+          <Route path="/cerberus" element={<Cerberus/>} />
           <Route path="/eats" element={<Eats/>} />
           <Route path="*" element={<PageNotFound />} />
         </Routes>
