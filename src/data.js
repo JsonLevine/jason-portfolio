@@ -16,7 +16,10 @@ import optimizelyIcon from "./assets/icons/Optimizely-logo.svg";
 import wordpressIcon from "./assets/icons/Wordpress-logo.svg";
 import jlingoImg from "./assets/projects/jlingo.png";
 import strongholdImg from "./assets/projects/stronghold.png";
-import fiverrGigImg from "./assets/projects/fiverrGig.png";
+import cerberusPreview from "./assets/projects/cerberusPreview.png";
+import cerberusPreviewMoving from "./assets/projects/cerberusPreviewMoving.gif";
+import recipeBook from "./assets/projects/recipeBook.png";
+import recipeBookPreview from "./assets/projects/recipeBookPreview.png";
 import comingSoonTapeImg from "./assets/projects/comingSoonTape.png";
 import chrisHeadshot from "./assets/Chris_headshot.jpg";
 import adityaHeadshot from "./assets/Aditya_headshot.jpg";
@@ -52,21 +55,30 @@ export const projects = [
     newTab: true,
   },
   {
-    title: "Find me on Fiverr",
-    subtitle: "Accessibility Audits",
+    title: "Cerberus",
+    subtitle: "React + TailwindCSS + Vite",
     description:
-      "I have an open freelance gig posted on Fiverr where I run accessibility audits for smaller websites. I work to provide them feedback and actional improvement steps to address accessibility concerns",
-    image: fiverrGigImg,
-    link: "https://www.fiverr.com/json_levine/run-an-accessibility-audit-and-provide-clear-actionable-feedback",
-    newTab: true,
+      "A simple archive that I created for myself in order to keep track of Movies, TV Shows, and Video Games that I have watched or played. Lots of work still to be done to add in all media I've ever consumed.",
+    image: cerberusPreviewMoving,
+    link: "/cerberus",
+    newTab: false,
   },
   {
-    title: "More Coming Soon!",
-    subtitle: "???",
+    title: "Recipe Book",
+    subtitle: "React + TailwindCSS",
     description:
-      "I currently have a few more projects in the works that I can't wait to share with you! Stay tuned for updates.  In the meantime, you can check out my other projects above.",
-    image: comingSoonTapeImg,
+      "A simple recipe book that I created for myself in order to keep track of my favorite recipes. I am still actively working on adding new recipes in here.",
+    image: recipeBookPreview,
+    link: "/eats",
+    newTab: false,
   },
+  // {
+  //   title: "More Coming Soon!",
+  //   subtitle: "???",
+  //   description:
+  //     "I currently have a few more projects in the works that I can't wait to share with you! Stay tuned for updates.  In the meantime, you can check out my other projects above.",
+  //   image: comingSoonTapeImg,
+  // },
 ];
 
 export const testimonials = [
